@@ -2,15 +2,15 @@ Proposed agenda is to go through the following to rampup your knowledge on Kuber
 
 Beginners (100 - 200)
 ---------------------
-* Kubernetes Getting started: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/getting-started
-* Install Kubernetes cluster using kops: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/install-cluster
-* Kubernetes Deployment concepts: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/deployment-concepts
+1. Kubernetes Getting started: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/getting-started
+2. Install Kubernetes cluster using kops: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/install-cluster
+3. Kubernetes Deployment concepts: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/deployment-concepts
 
 Mid-level (200 - 300)
 ---------------------
 * Logging and Monitoring Kubernetes cluster
-** Kubernetes - cluster logging: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-logging
-** Kubernetes - cluster monitoring: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-monitoring
+    ** Kubernetes - cluster logging: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-logging
+    ** Kubernetes - cluster monitoring: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-monitoring
 * Upgrading Kubernetes cluster
 ** In-place upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#inplace-upgrade
 ** Blue/Green upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#bluegreen-upgrade
