@@ -8,14 +8,14 @@ Beginners (100 - 200)
 
 Mid-level (200 - 300)
 ---------------------
-* Logging and Monitoring Kubernetes cluster
-    ** Kubernetes - cluster logging: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-logging
-    ** Kubernetes - cluster monitoring: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-monitoring
-* Upgrading Kubernetes cluster
-** In-place upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#inplace-upgrade
-** Blue/Green upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#bluegreen-upgrade
-* Cluster scaling: 
-* Configuration and Secrets Management: 
+1. Logging and Monitoring Kubernetes cluster
+1a. Kubernetes - cluster logging: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-logging
+1b. Kubernetes - cluster monitoring: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-monitoring
+2. Upgrading Kubernetes cluster
+2a. In-place upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#inplace-upgrade
+2b. Blue/Green upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#bluegreen-upgrade
+3. Cluster scaling: 
+4. Configuration and Secrets Management: 
 
 Advanced (300+)
 ---------------
