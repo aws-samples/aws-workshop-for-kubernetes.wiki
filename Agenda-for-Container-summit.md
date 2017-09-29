@@ -20,17 +20,25 @@ Mid-level (200 - 300)
     * In-place upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#inplace-upgrade
     * Blue/Green upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#bluegreen-upgrade
 
-6. Cluster scaling: 
-7. Configuration and Secrets Management: 
+6. Cluster scaling 
+
+7. Configuration and Secrets Management 
 
 Advanced (300+)
 ---------------
-* Pod Autoscaling
-* Network policies with Calico
-* CI/CD pipeline
-* StatefulSet with EBS
-* ALB ingress controller
-* Nginx ingress controller
-* Service mesh integration
-** with Linkerd: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/service-mesh
-** with Istio/Envoy
+8. Pod Autoscaling
+
+9. Network policies with Calico
+
+10. CI/CD pipeline
+
+11. StatefulSet with EBS
+
+12. ALB ingress controller
+
+13. Nginx ingress controller
+
+14. Service mesh integration
+
+    * with Linkerd: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/service-mesh
+    * with Istio/Envoy
