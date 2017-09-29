@@ -2,29 +2,29 @@ Proposed agenda is to go through the following to rampup your knowledge on Kuber
 
 Beginners (100 - 200)
 ---------------------
-- Kubernetes Getting started: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/getting-started
-- Install Kubernetes cluster using kops: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/install-cluster
-- Kubernetes Deployment concepts: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/deployment-concepts
+* Kubernetes Getting started: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/getting-started
+* Install Kubernetes cluster using kops: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/install-cluster
+* Kubernetes Deployment concepts: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/deployment-concepts
 
 Mid-level (200 - 300)
 ---------------------
-- Logging and Monitoring Kubernetes cluster
--- Kubernetes - cluster logging: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-logging
--- Kubernetes - cluster monitoring: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-monitoring
-- Upgrading Kubernetes cluster
--- In-place upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#inplace-upgrade
--- Blue/Green upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#bluegreen-upgrade
-- Cluster scaling: 
-- Configuration and Secrets Management: 
+* Logging and Monitoring Kubernetes cluster
+** Kubernetes - cluster logging: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-logging
+** Kubernetes - cluster monitoring: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-monitoring
+* Upgrading Kubernetes cluster
+** In-place upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#inplace-upgrade
+** Blue/Green upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#bluegreen-upgrade
+* Cluster scaling: 
+* Configuration and Secrets Management: 
 
 Advanced (300+)
 ---------------
-- Pod Autoscaling
-- Network policies with Calico
-- CI/CD pipeline
-- StatefulSet with EBS
-- ALB ingress controller
-- Nginx ingress controller
-- Service mesh integration
--- with Linkerd: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/service-mesh
--- with Istio/Envoy
+* Pod Autoscaling
+* Network policies with Calico
+* CI/CD pipeline
+* StatefulSet with EBS
+* ALB ingress controller
+* Nginx ingress controller
+* Service mesh integration
+** with Linkerd: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/service-mesh
+** with Istio/Envoy
