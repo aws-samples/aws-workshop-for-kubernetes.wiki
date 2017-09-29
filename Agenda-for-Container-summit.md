@@ -9,8 +9,8 @@ Beginners (100 - 200)
 Mid-level (200 - 300)
 ---------------------
 1. Logging and Monitoring Kubernetes cluster
-1a. Kubernetes - cluster logging: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-logging
-1b. Kubernetes - cluster monitoring: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-monitoring
+    1a. Kubernetes - cluster logging: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-logging
+    1b. Kubernetes - cluster monitoring: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-monitoring
 2. Upgrading Kubernetes cluster
 2a. In-place upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#inplace-upgrade
 2b. Blue/Green upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#bluegreen-upgrade
