@@ -3,17 +3,23 @@ Proposed agenda is to go through the following to rampup your knowledge on Kuber
 Beginners (100 - 200)
 ---------------------
 1. Kubernetes Getting started: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/getting-started
+
 2. Install Kubernetes cluster using kops: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/install-cluster
+
 3. Kubernetes Deployment concepts: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/deployment-concepts
 
 Mid-level (200 - 300)
 ---------------------
 1. Logging and Monitoring Kubernetes cluster
+
     1a. Kubernetes - cluster logging: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-logging
     1b. Kubernetes - cluster monitoring: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/cluster-monitoring
+
 2. Upgrading Kubernetes cluster
-2a. In-place upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#inplace-upgrade
-2b. Blue/Green upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#bluegreen-upgrade
+
+    2a. In-place upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#inplace-upgrade
+    2b. Blue/Green upgrade: https://github.com/arun-gupta/kubernetes-aws-workshop/tree/master/upgrade-clusters#bluegreen-upgrade
+
 3. Cluster scaling: 
 4. Configuration and Secrets Management: 
 
