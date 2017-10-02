@@ -24,10 +24,10 @@ Mid-level (200 - 300)
 
 7. Configuration and Secrets Management 
 
-Advanced (300+)
----------------
 8. Pod Autoscaling
 
+Advanced (300+)
+---------------
 9. Network policies with Calico
 
 10. CI/CD pipeline
