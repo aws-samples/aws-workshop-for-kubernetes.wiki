@@ -11,10 +11,10 @@
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/service-mesh[service-mesh] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/config-secrets[config-secrets] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/cluster-logging[cluster-logging] | |
-| cluster-monitoring | |
-| statefulsets | |
-| calico | |
-| app-scaling | |
-| upgrade-clusters | |
-| roles | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/cluster-monitoring[cluster-monitoring] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/statefulsets[statefulsets] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/calico[calico] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/app-scaling[app-scaling] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/upgrade-clusters[upgrade-clusters] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/roles[roles] | |
 |=======
