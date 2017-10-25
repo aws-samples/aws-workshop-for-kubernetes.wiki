@@ -1,7 +1,8 @@
 [width="100%"]
 |=======
 |Chapter |Reviewer| Status
-| prereqs.adoc | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/readme.adoc[readme.adoc] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/prereqs.adoc[prereqs.adoc] | |
 | getting-started | |
 | cluster-install | |
 | developer-concepts | |
