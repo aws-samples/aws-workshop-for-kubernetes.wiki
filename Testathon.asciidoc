@@ -1,19 +1,19 @@
 [width="100%"]
 |=======
 |Chapter |Reviewer| Status
-| prereqs.adoc |
-| getting-started |
-| cluster-install |
-| developer-concepts |
-| microservices |
-| helm |
-| service-mesh |
-| config-secrets |
-| cluster-logging |
-| cluster-monitoring |
-| statefulsets |
-| calico |
-| app-scaling |
-| upgrade-clusters |
-| roles |
+| prereqs.adoc | |
+| getting-started | |
+| cluster-install | |
+| developer-concepts | |
+| microservices | |
+| helm | |
+| service-mesh | |
+| config-secrets | |
+| cluster-logging | |
+| cluster-monitoring | |
+| statefulsets | |
+| calico | |
+| app-scaling | |
+| upgrade-clusters | |
+| roles | |
 |=======
