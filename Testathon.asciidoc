@@ -3,12 +3,12 @@
 |Chapter |Reviewer| Status
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/readme.adoc[readme.adoc] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/prereqs.adoc[prereqs.adoc] | |
-| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/getting-started[getting-started] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/getting-started[getting-started] | Yaniv |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/cluster-install[cluster-install] | |
-| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/developer-concepts[developer-concepts] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/developer-concepts[developer-concepts] | Peter |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/microservices[microservices] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/helm[helm] | |
-| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/service-mesh[service-mesh] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/service-mesh[service-mesh] | Chris |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/config-secrets[config-secrets] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/cluster-logging[cluster-logging] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/cluster-monitoring[cluster-monitoring] | |
@@ -17,4 +17,5 @@
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/app-scaling[app-scaling] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/upgrade-clusters[upgrade-clusters] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/roles[roles] | |
+| Windows install | Brian |
 |=======
