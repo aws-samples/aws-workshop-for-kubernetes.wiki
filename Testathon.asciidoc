@@ -6,7 +6,7 @@
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/getting-started[getting-started] | Yaniv |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/cluster-install[cluster-install] | Brian |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/developer-concepts[developer-concepts] | Peter |
-| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/microservices[microservices] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/microservices[microservices] | Trevor |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/helm[helm] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/service-mesh[service-mesh] | Chris |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/config-secrets[config-secrets] | |
