@@ -13,7 +13,7 @@
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/cluster-logging[cluster-logging] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/cluster-monitoring[cluster-monitoring] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/statefulsets[statefulsets] | |
-| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/calico[calico] | |
+| link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/calico[calico] | Arun |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/app-scaling[app-scaling] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/upgrade-clusters[upgrade-clusters] | |
 | link:https://github.com/arun-gupta/kubernetes-aws-workshop/blob/master/roles[roles] | |
